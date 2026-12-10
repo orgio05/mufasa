@@ -1,0 +1,105 @@
+<html>
+    <head>
+        <style>
+            .container{
+                display: grid;
+                grid-template-areas: "nav header header header" "sidebar hero hero hero" "sidebar card1 card2 card3" "footer footer footer footer";
+                grid-template-columns: repeat(4, 1fr);
+                grid-template-rows: 150px 300px 290px 100px;
+                gap: 15px;
+                background-color: #451a03;
+                padding: 15px;
+                color: #ffffff;
+            }
+            .container .nav{
+                grid-area: nav;
+                background-color: #78350f;
+            }
+            .container .header{
+                grid-area: header;
+                background-color: #b45309;
+            }
+            .container .sidebar{
+                grid-area: sidebar;
+                background-color: #78350f;
+            }
+            .container .hero{
+                grid-area: hero;
+                background-color: #d97706;
+            }
+            .container .card1{
+                grid-area: card1;
+                background-color: #92400e;
+            }
+            .container .card2{
+                grid-area: card2;
+                background-color: #92400e;
+            }
+            .container .card3{
+                grid-area: card3;
+                background-color: #92400e;
+            }
+            .container .footer{
+                grid-area: footer;
+                background-color: #78350f;
+            }
+            .container div{
+                padding: 15px;
+                border-radius: 8px;
+                text-align: center;
+            }
+            .header a{
+                color: #fef3c7;
+                margin: 15px;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            .side-img{
+                width: 100%;
+                height: 100%;
+                border-radius: 8px;
+            }
+            .card-img{
+                width: 100%;
+                height: 120px;
+                border-radius: 8px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav">
+                <img class="side-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkjioUFgV2vBAs167Eq86GLmXmoHnIxmeKDIoAiT9JTRWVURbbLBXuvuwt&s=10">
+            </div>
+            <div class="header">
+                <a href="index.html">Танилцуулга</a>
+                <a href="index1.html">Дүрүүд</a>
+                <a href="index2.html">Ашиг орлого</a>
+                <a href="index3.html">Сонирхолтой баримт ба шүүмж</a>
+            </div>
+            <div class="sidebar">
+                <img class="side-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdaUsi67mrzxi89YICO9ZDbo9Y4useRtL4jUj6NOgw5w_aPMIwQJazlPQ&s=10">
+            </div>
+            <div class="hero">
+                <h2>Сонирхолтой баримт ба киноны шүүмж</h2>
+                <div>Зураг авалтын ард аниматорууд арслангийн алхаа, хөдөлгөөнийг судлахын тулд студидээ жинхэнэ арслан хүртэл авчирч байжээ. Өнөөдөр шүүмжлэгчид болон үзэгчид "Араатны хаан арслан"-г бүх цаг үеийн хамгийн шилдэг хүүхэлдэйн кинонуудын нэг гэж үздэг.</div>
+            </div>
+            <div class="card1">
+                <h3>Анхны нэр</h3>
+                <div>Дисней арслангууд ширэнгэн ойд биш, харин Африкийн саваннад амьдардаг гэдгийг анзаарахаас өмнө тус киног анх "Ширэнгэн ойн хаан" гэж нэрлэж байжээ. Мөн Диснейн шилдэг аниматорууд "Покахонтас"-ыг илүү амжилт олно гэж бодоод тэр кинон дээр ажилласан байна!</div>
+            </div>
+            <div class="card2">
+                <img class="card-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiBVRDiGRaelLMNIXRSfPxTlqATmLi7QyHGZsXTNcMxWForUukfUcgFXN0&s=10">
+                <h3>Хуурамч арслангийн архираан</h3>
+                <div>Жинхэнэ арслангийн архираан кинонд хэтэрхий сул сонсогдож байсан тул дууны найруулагчид барын архираан болон төмөр хогийн сав руу архирсан дуу оруулагчийн хоолойг ашиглажээ!</div>
+            </div>
+            <div class="card3">
+                <h3>Үзэгчдийн үнэлгээ</h3>
+                <div>Шүүмжлэгчид гараар зурсан дүрслэл, сэтгэл хөдөлгөм түүх болон дуу хөгжмийг нь өндрөөр үнэлсэн. Тус кино Rotten Tomatoes дээр 93%-ийн эерэг үнэлгээтэй бөгөөд IMDb дээр 1 сая гаруй үзэгчдээс 8.5/10 оноо авчээ.</div>
+            </div>
+            <div class="footer">
+                <div>Улаанбаатар 2026</div>
+            </div>
+        </div>
+    </body>
+</html>

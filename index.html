@@ -1,0 +1,104 @@
+<html>
+    <head>
+        <style>
+            .container{
+                display: grid;
+                grid-template-areas: "nav header header header" "sidebar hero hero hero" "sidebar card1 card2 card3" "footer footer footer footer";
+                grid-template-columns: repeat(4, 1fr);
+                grid-template-rows: 150px 300px 290px 100px;
+                gap: 15px;
+                background-color: #451a03;
+                padding: 15px;
+                color: #ffffff;
+            }
+            .container .nav{
+                grid-area: nav;
+                background-color: #78350f;
+            }
+            .container .header{
+                grid-area: header;
+                background-color: #b45309;
+            }
+            .container .sidebar{
+                grid-area: sidebar;
+                background-color: #78350f;
+            }
+            .container .hero{
+                grid-area: hero;
+                background-color: #d97706;
+            }
+            .container .card1{
+                grid-area: card1;
+                background-color: #92400e;
+            }
+            .container .card2{
+                grid-area: card2;
+                background-color: #92400e;
+            }
+            .container .card3{
+                grid-area: card3;
+                background-color: #92400e;
+            }
+            .container .footer{
+                grid-area: footer;
+                background-color: #78350f;
+            }
+            .container div{
+                padding: 15px;
+                border-radius: 8px;
+                text-align: center;
+            }
+            .header a{
+                color: #fef3c7;
+                margin: 15px;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            .side-img{
+                width: 100%;
+                height: 100%;
+                border-radius: 8px;
+            }
+            .hero-img{
+                width: 100%;
+                height: 165px;
+                border-radius: 8px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav">
+                <img class="side-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTntU7wKmnS7NNkocvmII72P9r2jN5nOdrvQgFmh0-cMQ&s=10">
+            </div>
+            <div class="header">
+                <a href="index.html">Танилцуулга</a>
+                <a href="index1.html">Дүрүүд</a>
+                <a href="index2.html">Ашиг орлого</a>
+                <a href="index3.html">Сонирхолтой баримт ба шүүмж</a>
+            </div>
+            <div class="sidebar">
+                <img class="side-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIKXdyOLROpz6nAvWILkzgLmoKI4KJV4tMP49sM7Jz5kgQ82q-AIFrgg&s=10">
+            </div>
+            <div class="hero">
+                <img class="hero-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzUflcherbDOatmbogBJLWxO4zcT24jcK1di0N90jc4U5Nsx-79KlY51o&s=10">
+                <h2>Араатны хаан арслан (1994)</h2>
+            </div>
+            <div class="card1">
+                <h3>Киноны тухай</h3>
+                <div>"Араатны хаан арслан" нь Уолт Диснейн бүтээсэн 32 дахь бүрэн хэмжээний хүүхэлдэйн кино юм. Энэхүү бүтээл 1994 оны 6-р сард нээлтээ хийсэн бөгөөд Элтон Жоны алдарт дуунууд, Ханс Циммерийн хөгжим эгшиглэдэг.</div>
+            </div>
+            <div class="card2">
+                <h3>Найруулагч ба зохиолчид</h3>
+                <div>Киног Рожер Аллерс, Роб Минкофф нар найруулж, Дон Хан продюсерээр ажилласан. Зохиолыг Уильям Шекспирийн алдарт "Гамлет" жүжгээс сэдэвлэн бүтээжээ.</div>
+            </div>
+            <div class="card3">
+                <h3>Товч агуулга</h3>
+                <div>Залуу арслангийн гүег Симба хорон санаат авга ах Сорвитын заль мэхэнд хууртан Бахархлын нутгаас зугтана. Тимон, Пумба хоёрын тусламжтайгаар Симба өсөж том болон эргэн ирж хаан ширээнд суудаг.</div>
+            </div>
+            <div class="footer">
+                <div>Улаанбаатар 2026</div>
+            </div>
+        </div>
+    </body>
+</html>
